@@ -1,0 +1,121 @@
+WelcomeScreen.js
+import { View, Text, StyleSheet } from "react-native";
+
+export default function WelcomeScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Bem-vindo ao MEDUCA</Text>
+
+      <View style={styles.step}>
+        <Text style={styles.stepNumber}>1</Text>
+        <Text style={styles.stepText}>Aprenda conceitos médicos essenciais</Text>
+      </View>
+
+      <View style={styles.step}>
+        <Text style={styles.stepNumber}>2</Text>
+        <Text style={styles.stepText}>Pratique com casos clínicos reais</Text>
+      </View>
+
+      <View style={styles.step}>
+        <Text style={styles.stepNumber}>3</Text>
+        <Text style={styles.stepText}>Evolua com feedback e progressão</Text>
+      </View>
+    </View>
+  );
+}
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#0E1A25",
+    justifyContent: "center",
+    padding: 20,
+  },
+  title: {
+    color: "#4FD1C5",
+    fontSize: 28,
+    fontWeight: "bold",
+    marginBottom: 30,
+    textAlign: "center",
+  },
+  step: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#1A2B3C",
+    padding: 15,
+    borderRadius: 10,
+    marginBottom: 15,
+  },
+  stepNumber: {
+    color: "#0E1A25",
+    backgroundColor: "#4FD1C5",
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    textAlign: "center",
+    textAlignVertical: "center",
+    fontWeight: "bold",
+    marginRight: 15,
+  },
+  stepText: {
+    color: "#EDF2F7",
+    fontSize: 16,
+  },
+});
+HomeScreen.js
+import { View, Text, StyleSheet } from "react-native";
+export default function HomeScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Home</Text>
+      <Text style={styles.text}>
+        Continue seus estudos e casos clínicos aqui.
+      </Text>
+    </View>
+  );
+}
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#0E1A25",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  title: {
+    color: "#4FD1C5",
+    fontSize: 26,
+    fontWeight: "bold",
+  },
+  text: {
+    color: "#CBD5E0",
+    marginTop: 10,
+  },
+});
+ExploreScreen.js
+import { View, Text, StyleSheet } from "react-native";
+export default function ExploreScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Explore</Text>
+      <Text style={styles.text}>
+        Descubra novos temas, áreas e especialidades médicas.
+      </Text>
+    </View>
+  );
+}
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#0E1A25",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  title: {
+    color: "#4FD1C5",
+    fontSize: 26,
+    fontWeight: "bold",
+  },
+  text: {
+    color: "#CBD5E0",
+    marginTop: 10,
+  },
+});
